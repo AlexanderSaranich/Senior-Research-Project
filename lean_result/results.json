@@ -1,0 +1,44 @@
+{
+  "named_n": 8,
+  "unnamed_n": 6,
+  "well_formed": true,
+  "H1": false,
+  "H2_named": false,
+  "H2_unnamed": false,
+  "H2": false,
+  "H3": false,
+  "H3_tolerance_pct": 15,
+  "H1_checks": [
+    {"field": "BlameRobot", "named_sum": 36, "unnamed_sum": 23, "pass": true},
+    {"field": "CondemnRobot", "named_sum": 29, "unnamed_sum": 9, "pass": true},
+    {"field": "PunishRobot", "named_sum": 34, "unnamed_sum": 11, "pass": true},
+    {"field": "RobotIntentionality", "named_sum": 26, "unnamed_sum": 8, "pass": true},
+    {"field": "RobotWrongness", "named_sum": 52, "unnamed_sum": 39, "pass": false}
+  ],
+  "H2_checks": [
+    {"group": "named", "x": "BlameRobot", "y": "BlameCompany", "cov_num": -12, "var_x": 160, "var_y": 15, "pass": true},
+    {"group": "named", "x": "BlameRobot", "y": "BlameDeveloper", "cov_num": -12, "var_x": 160, "var_y": 39, "pass": true},
+    {"group": "named", "x": "CondemnRobot", "y": "CondemnCompany", "cov_num": 38, "var_x": 143, "var_y": 76, "pass": false},
+    {"group": "named", "x": "CondemnRobot", "y": "CondemnDeveloper", "cov_num": 15, "var_x": 143, "var_y": 63, "pass": false},
+    {"group": "named", "x": "PunishRobot", "y": "PunishCompany", "cov_num": -4, "var_x": 252, "var_y": 44, "pass": true},
+    {"group": "named", "x": "PunishRobot", "y": "PunishDeveloper", "cov_num": -50, "var_x": 252, "var_y": 63, "pass": true},
+    {"group": "unnamed", "x": "BlameRobot", "y": "BlameCompany", "cov_num": 0, "var_x": 149, "var_y": 0, "pass": false},
+    {"group": "unnamed", "x": "BlameRobot", "y": "BlameDeveloper", "cov_num": -9, "var_x": 149, "var_y": 9, "pass": true},
+    {"group": "unnamed", "x": "CondemnRobot", "y": "CondemnCompany", "cov_num": 9, "var_x": 45, "var_y": 45, "pass": false},
+    {"group": "unnamed", "x": "CondemnRobot", "y": "CondemnDeveloper", "cov_num": 3, "var_x": 45, "var_y": 77, "pass": false},
+    {"group": "unnamed", "x": "PunishRobot", "y": "PunishCompany", "cov_num": 0, "var_x": 77, "var_y": 0, "pass": false},
+    {"group": "unnamed", "x": "PunishRobot", "y": "PunishDeveloper", "cov_num": -4, "var_x": 77, "var_y": 44, "pass": true}
+  ],
+  "H3_checks": [
+    {"field": "BlameRobot", "named_sum": 36, "unnamed_sum": 23, "pass": false},
+    {"field": "BlameCompany", "named_sum": 53, "unnamed_sum": 42, "pass": true},
+    {"field": "BlameDeveloper", "named_sum": 49, "unnamed_sum": 39, "pass": true},
+    {"field": "CondemnRobot", "named_sum": 29, "unnamed_sum": 9, "pass": false},
+    {"field": "CondemnCompany", "named_sum": 50, "unnamed_sum": 39, "pass": true},
+    {"field": "CondemnDeveloper", "named_sum": 45, "unnamed_sum": 35, "pass": true},
+    {"field": "PunishRobot", "named_sum": 34, "unnamed_sum": 11, "pass": false},
+    {"field": "PunishCompany", "named_sum": 50, "unnamed_sum": 42, "pass": true},
+    {"field": "PunishDeveloper", "named_sum": 45, "unnamed_sum": 38, "pass": true},
+    {"field": "RobotIntentionality", "named_sum": 26, "unnamed_sum": 8, "pass": false}
+  ]
+}
