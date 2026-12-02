@@ -1,0 +1,9 @@
+name = "LeanResult"
+defaultTargets = ["LeanResult"]
+
+[[lean_lib]]
+name = "LeanResult"
+
+[[lean_exe]]
+name = "report"
+root = "Main"
