@@ -10,8 +10,7 @@ the company and developer behind it.
 
 As AI becomes more human-like, people attribute more intent to it, and that shapes their
 moral judgments. Names are a common way of making robots seem more human, but earlier moral
-judgment studies, including Sullivan & Wamba's *Moral Judgments in the Age of Artificial
-Intelligence* (J. Business Ethics, 2022), have not controlled for them. This project is an A/B
+judgment studies have not controlled for them. This project is an A/B
 replication of their first experiment, with the robot named in one condition and unnamed in
 the other.
 
